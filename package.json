@@ -1,6 +1,6 @@
 {
   "name": "axis-allies-ai",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Browser-based Axis & Allies-style strategy game with LLM AI players (BYOK). Two maps: America FFA and the 1942 world board.",
   "license": "MIT",
   "type": "module",
